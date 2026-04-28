@@ -1,0 +1,9 @@
+
+# dein Funktionen in der ersten Zeile
+
+def main()->None:
+
+  #Hier die Funktionen ausführen
+
+if __name__ == "__main__":
+  main() # initialisiert dieses Projekt richtig
